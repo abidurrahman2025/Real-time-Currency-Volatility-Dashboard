@@ -7,7 +7,6 @@ Live, interactive dashboard that visualizes currency-pair volatility in real tim
 - Data: Real-time FX quotes (polling or websocket-capable APIs)
 - Analytics: rolling volatility (std. dev. of log returns), realized volatility, heatmaps, alerts
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Table of Contents
 - [Why this project](#why-this-project)
