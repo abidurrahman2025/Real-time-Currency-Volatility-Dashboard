@@ -211,7 +211,7 @@ with col1:
         st.warning("No data available. Please check your currency pair selections.")
 
 with col2:
-    st.subheader("📊 Volatility Metrics")
+    st.subheader("Volatility Metrics")
 
     if data_dict:
         # Display current metrics
@@ -252,7 +252,7 @@ with col2:
                     st.write("")
 
 # Additional metrics section
-st.subheader("📊 Detailed Analysis")
+st.subheader("Detailed Analysis")
 
 if data_dict:
     # Create columns for additional charts
@@ -367,7 +367,7 @@ if auto_refresh:
 
 # Footer
 st.markdown("---")
-st.caption("💡 Dashboard refreshes automatically. Use sidebar controls to adjust settings.")
+st.caption("Dashboard refreshes automatically. Use sidebar controls to adjust settings.")
 
 # Add to dashboard.py for alert functionality
 
@@ -389,6 +389,6 @@ def check_volatility_alerts(data_dict, threshold=2.0):
 # In main app:
 alerts = check_volatility_alerts(data_dict, threshold=1.5)
 if alerts:
-    with st.expander("🚨 High Volatility Alerts", expanded=True):
+    with st.expander("High Volatility Alerts", expanded=True):
         for alert in alerts:
             st.error(f"{alert['currency']}: Volatility {alert['volatility']:.2f}% > {alert['threshold']}% threshold")
